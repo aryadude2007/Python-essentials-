@@ -1,0 +1,17 @@
+n = int(input("Enter number of students: "))
+total = 0
+
+if n > 0:
+    for i in range(n):
+        marks = 0
+
+        for j in range(5):
+            marks += float(input("Enter marks: "))
+
+        avg = marks / 5
+        print("Student average:", avg)
+        total += avg
+
+    print("Class average:", total/n)
+else:
+    print("Invalid number of students")
