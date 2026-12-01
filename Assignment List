@@ -1,0 +1,15 @@
+a = ["Python", "DBMS", "DSA"]
+
+print("Original list:", a)
+
+new = input("Enter new assignment: ")
+a.append(new)
+
+done = input("Enter completed assignment: ")
+
+if done in a:
+    a.remove(done)
+else:
+    print("Assignment not found")
+
+print("Updated list:", a)
