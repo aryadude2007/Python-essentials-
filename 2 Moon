@@ -1,0 +1,18 @@
+EARTH = 9.81
+MOON = 1.62
+
+def weight(mass, gravity):
+    return mass * gravity
+
+m = float(input("Enter mass in kg: "))
+
+print("Earth weight:", weight(m, EARTH), "N")
+print("Moon weight:", weight(m, MOON), "N")
+
+layout = "Weight Calculator"
+
+print("Constant: EARTH")
+print("Function: weight")
+print("Data type:", type(layout))
+print("Parameter: mass")
+print("Operator: *")
