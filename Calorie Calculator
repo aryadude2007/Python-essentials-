@@ -1,0 +1,8 @@
+def calculate_calories(c, f, p):
+    return c*4 + f*9 + p*4
+
+c = float(input("Enter carbohydrates: "))
+f = float(input("Enter fats: "))
+p = float(input("Enter proteins: "))
+
+print("Total calories:", calculate_calories(c,f,p))
